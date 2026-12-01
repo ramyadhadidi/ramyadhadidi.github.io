@@ -5,6 +5,11 @@ redirect_from:
   - /about
 
 feature_row:
+  - title: "Workshop Co-Chair"
+    excerpt: "SPICE: Sparsity, the Key Ingredient from HPC to Efficient LLMs; MICRO 2025 & 2026."
+    url: "https://spice.cs.umd.edu/"
+    btn_label: "Workshop"
+    btn_class: "btn--inverse"
   - title: "Invited Talk"
     excerpt: "On-Device Computing: Rain AI's Mission for Energy-Efficient AI Hardware; UCI IAP Workshop, 2024."
     url: "https://vimeo.com/showcase/10699125?video=943465496"

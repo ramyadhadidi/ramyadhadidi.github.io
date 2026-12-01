@@ -89,7 +89,8 @@ redirect_from:
 # Service {#service}
 
 ### Organization Committee
-- [Spice'25@MICRO](https://spice.cs.umd.edu/), Co-Chair
+- [Spice'26@MICRO](https://spice.cs.umd.edu/), Co-Chair
+- [Spice'25@MICRO](https://spice.cs.umd.edu/2025/index.html), Co-Chair
 
 ### Session Chair
 - [ISCA 2026](https://www.iscaconf.org/isca2026/), Session LLMs 1
