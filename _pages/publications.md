@@ -14,6 +14,12 @@ title: "Publications"
       [__[Blog]__](https://ramyadhadidi.github.io/entries/split-decode/)
       </sup>  
 
+  * __VortexSynth: Profile-Guided Benchmark Reconstruction for GPU Architecture Research__  
+      Huanzhi Pu, Chulhyung Park, Chihyo Ahn, _Ramyad Hadidi_, Hyesoon Kim  
+      <sup>
+      [__[Paper]__](https://arxiv.org/abs/2610.12661)
+      </sup>  
+
   * __Early Silicon of Raptor: The First 3D-DRAM Accelerator for Generative Inference__  
       Prashant J. Nair, _Ramyad Hadidi_, Subramani Ganesh, Sangamesh Kodge, Shubhankit Rathore, Neil Thanawala, Nikitha Reddy, Gyanesh Saharia, Vinayak Patankar, Arun Tiruvur, Nithesh Kurella, and Sudeep Bhoja  
       [ISCA'26](https://www.iscaconf.org/isca2026/)  

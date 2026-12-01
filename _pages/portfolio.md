@@ -67,7 +67,8 @@ redirect_from:
 
 1. [Time Multiplexing and Weight Duplication in Efficient In-Memory Computing](https://patents.google.com/patent/US20250321684A1/en). <small>Oct. 2025</small>
 2. [High-Speed In-Memory Computing Using Dynamical Memory](https://patents.google.com/patent/US20250238482A1/en). <small>Jul. 2025</small>
-3. [System and Method of Transposed Matrix-Vector Multiplication](https://patents.google.com/patent/US12608439B2/en). <small>Mar. 2025</small>
+3. [System and Method of Transposed Matrix-Vector Multiplication](https://patents.google.com/patent/US12608439B2/en). <small>Mar. 2025</small>  
+   <small>Continuations: [US20260220227A1](https://patents.google.com/patent/US20260220227A1/en) (Jul. 2026), [US20260278038A1](https://patents.google.com/patent/US20260278038A1/en) (Sep. 2026)</small>
 
 ### Provisional / Pending
 

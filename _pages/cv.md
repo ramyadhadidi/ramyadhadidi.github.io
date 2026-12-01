@@ -55,7 +55,7 @@ My single-page CV
   Major GPA: 4.00/4.00  
 
 ## Publications & Patents
-  * 48+ Publications (h-index 22) at top tier architecture, systems, and robotic venues, see [/publications](https://ramyadhadidi.github.io/publications/)
+  * 48+ Publications (h-index 23) at top tier architecture, systems, and robotic venues, see [/publications](https://ramyadhadidi.github.io/publications/)
   * Author of 9 patents on AI hardware accelerators
 
 ## Honors
