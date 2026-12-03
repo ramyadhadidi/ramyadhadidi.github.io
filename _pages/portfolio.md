@@ -89,6 +89,7 @@ redirect_from:
 # Service {#service}
 
 ### Organization Committee
+- [HPDC 2027](https://hpdc.sci.utah.edu/2027/), Workshops and Tutorials Co-Chair
 - [Spice'26@MICRO](https://spice.cs.umd.edu/), Co-Chair
 - [Spice'25@MICRO](https://spice.cs.umd.edu/2025/index.html), Co-Chair
 
