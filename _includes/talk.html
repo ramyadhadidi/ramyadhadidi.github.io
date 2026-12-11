@@ -1,0 +1,9 @@
+{% comment %} One talk from _data/talks.yml. Usage: {% include talk.html talk=talk %} {% endcomment %}{% assign t = include.talk %}
+<li class="talk">
+  <a class="talk__badge" href="{{ t.url }}">{{ t.badge }}</a>
+  <div class="talk__body">
+    <span class="talk__title">{% if t.panel %}Panel{% if t.title %}: {% endif %}{% endif %}{{ t.title }}</span>
+    <span class="talk__meta">{{ t.event }}{% if t.place %} <span class="talk__sep" aria-hidden="true">·</span> <span class="talk__nowrap">{{ t.place }}</span>{% endif %} <span class="talk__sep" aria-hidden="true">·</span> <span class="talk__nowrap">{{ t.date }}</span></span>
+    {% if t.links %}<span class="talk__links">{% for l in t.links %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endfor %}</span>{% endif %}
+  </div>
+</li>

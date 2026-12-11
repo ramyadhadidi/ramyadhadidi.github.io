@@ -1,0 +1,578 @@
+# Publications, newest first. Rendered on /publications/ by _includes/publication.html.
+#
+# To add a paper, copy a block and edit it:
+#   id:         unique anchor, e.g. /publications/#raptor-isca26
+#   badge:      the box on the left, "VENUE YYYY"
+#   venue_url:  optional; makes the badge a link to the venue
+#   venue:      optional gray line (markdown) for what the badge cannot say: Workshop at ..., Demo, Poster
+#   year:       sorts the paper under a year heading and drives the year filter
+#   tags:       area ids from _data/pub_tags.yml (1-3 per paper)
+#   authors:    plain text, names separated by commas (no "and"); "Ramyad Hadidi" is emphasized automatically
+#   links:      shown as [Label] | [Label]
+#   highlights: shown in bold without a link, e.g. Best Paper Nominee
+#   footnotes:  optional small lines under the links
+#
+# Only venue is markdown; all other text prints as-is, so use typographic apostrophes (’).
+
+# ---------------------------------------------------------------- 2026
+
+- id: split-decode-arxiv26
+  badge: "arXiv 2026"
+  year: 2026
+  tags: [llm, distributed, characterization]
+  title: "Should You Split Decode? Disaggregation Across Future Models and Accelerators"
+  authors: "Ramyad Hadidi"
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2611.08299" }
+    - { label: "Blog", url: "https://ramyadhadidi.github.io/entries/split-decode/" }
+
+- id: vortexsynth-arxiv26
+  badge: "arXiv 2026"
+  year: 2026
+  tags: [characterization]
+  title: "VortexSynth: Profile-Guided Benchmark Reconstruction for GPU Architecture Research"
+  authors: "Huanzhi Pu, Chulhyung Park, Chihyo Ahn, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2610.12661" }
+
+- id: raptor-isca26
+  badge: "ISCA 2026"
+  venue_url: "https://www.iscaconf.org/isca2026/"
+  year: 2026
+  tags: [llm, accelerators, near-data, distributed]
+  title: "Early Silicon of Raptor: The First 3D-DRAM Accelerator for Generative Inference"
+  authors: "Prashant J. Nair, Ramyad Hadidi, Subramani Ganesh, Sangamesh Kodge, Shubhankit Rathore, Neil Thanawala, Nikitha Reddy, Gyanesh Saharia, Vinayak Patankar, Arun Tiruvur, Nithesh Kurella, Sudeep Bhoja"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/dMatrix-Raptor-ISCA.pdf" }
+    - { label: "DOI", url: "https://doi.org/10.1109/ISCA66397.2026.00183" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/dMatrix-Raptor-ISCA-Slides.pdf" }
+    - { label: "Hot Chips ’26", url: "https://hc2026.hotchips.org/" }
+    - { label: "Blog", url: "https://ramyadhadidi.github.io/entries/3DDRAM-1/" }
+    - { label: "Visualizer", url: "https://xignoe.github.io/3d-dram-explained/" }
+    - { label: "Coverage", url: "https://ramyadhadidi.github.io/entries/3DDRAM-1/#coverage-of-raptor" }
+
+# ---------------------------------------------------------------- 2025
+
+- id: mustafar-neurips25
+  badge: "NeurIPS 2025"
+  venue_url: "https://neurips.cc/"
+  year: 2025
+  tags: [llm, sparsity]
+  title: "Mustafar: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference"
+  authors: "Donghyeon Joo, Helia Hosseini, Ramyad Hadidi, Bahar Asgari"
+  links:
+    - { label: "Paper", url: "https://www.arxiv.org/abs/2505.22913" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/Mustafar_NeurIPS.pdf" }
+    - { label: "Code", url: "https://github.com/dhjoo98/mustafar" }
+    - { label: "Talk", url: "https://recorder-v3.slideslive.com/?share=106688&s=b2e3c1eb-6746-4cf5-a0be-909f6407b78b" }
+
+- id: coruscant-micro25
+  badge: "MICRO 2025"
+  venue_url: "https://microarch.org/micro58/"
+  year: 2025
+  tags: [llm, sparsity, accelerators]
+  title: "Coruscant: Co-Designing GPU Kernel and Sparse Tensor Core to Advocate Unstructured Sparsity in Efficient LLM Inference"
+  authors: "Donghyeon Joo, Helia Hosseini, Ramyad Hadidi, Bahar Asgari"
+  links:
+    - { label: "Paper", url: "https://dl.acm.org/doi/10.1145/3725843.3756065" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/Coruscant_MICRO.pdf" }
+    - { label: "Code", url: "https://github.com/dhjoo98/coruscant" }
+    - { label: "Talk", url: "https://drive.google.com/file/d/1qXV01O6wB8EhNk1DXY_oobhGTuInSMgP/view?usp=sharing" }
+
+- id: la-superba-ispass25
+  badge: "ISPASS 2025"
+  venue_url: "https://ispass.org/ispass2025/"
+  year: 2025
+  tags: [sparsity, accelerators, characterization]
+  title: "La Superba: Leveraging a Self-Comparison Method to Understand the Performance Benefits of Sparse Acceleration Optimizations"
+  authors: "Nebil Ozer, Gregory Kollmer, Ramyad Hadidi, Bahar Asgari"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/ISPASS25_Sparse_Accelerator_Optimizations.pdf" }
+
+# ---------------------------------------------------------------- 2024
+
+- id: endor-arxiv24
+  badge: "arXiv 2024"
+  year: 2024
+  tags: [llm, sparsity]
+  title: "Endor: Hardware-Friendly Sparse Format for Offloaded LLM Inference"
+  authors: "Donghyeon Joo, Ramyad Hadidi, Soheil Feizi, Bahar Asgari"
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2406.11674" }
+
+- id: xray-nas-arxiv24
+  badge: "arXiv 2024"
+  year: 2024
+  tags: [hpc-graph]
+  title: "Network Architecture Search of X-Ray Based Scientific Applications"
+  authors: "Adarsha Balaji, Ramyad Hadidi, Gregory Kollmer, Mohammed E. Fouda, Prasanna Balaprakash"
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2404.10689" }
+
+# ---------------------------------------------------------------- 2023
+
+- id: lcp-csce23
+  badge: "CSCE 2023"
+  venue_url: "https://american-cse.org/csce2023/"
+  year: 2023
+  tags: [distributed, edge]
+  title: "LCP: A Low-Communication Parallelization Method for Fast Neural Network Inference for IoT"
+  authors: "Ramyad Hadidi, Bahar Asgari, Jiashen Cao, Younmin Bae, Da Eun Shim, Hyojong Kim, Sung-Kyu Lim, Michael S. Ryoo, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-csce23-LCP.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-csce23-LCP-slides.pdf" }
+
+- id: concurrent-nns-edge23
+  badge: "IEEE Edge 2023"
+  venue_url: "https://conferences.computer.org/edge/2023/"
+  year: 2023
+  tags: [distributed, edge]
+  title: "Reducing Inference Latency with Concurrent Architectures for Image Recognition at Edge"
+  authors: "Ramyad Hadidi, Jiashen Cao, Michael S. Ryoo, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-ConcurrentNNs.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-ConcurrentNNs-slides.pdf" }
+
+- id: robust-cdc-edge23
+  badge: "IEEE Edge 2023"
+  venue_url: "https://conferences.computer.org/edge/2023/"
+  year: 2023
+  tags: [distributed, edge]
+  title: "Creating Robust Deep Neural Networks With Coded Distributed Computing for IoT"
+  authors: "Ramyad Hadidi, Jiashen Cao, Bahar Asgari, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-RobustNN-With-CDC.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-RobustNN-With-CDC-slides.pdf" }
+
+- id: context-aware-robots-edge23
+  badge: "IEEE Edge 2023"
+  venue_url: "https://conferences.computer.org/edge/2023/"
+  year: 2023
+  tags: [robotics]
+  title: "Context-Aware Task Handling in Resource-Constrained Robots with Virtualization"
+  authors: "Ramyad Hadidi, Nima Shoghi, Bahar Asgari, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-Context-Aware-Robots.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-Context-Aware-Robots-slides.pdf" }
+    - { label: "Demo", url: "https://ramyadhadidi.github.io/files/hadidi-Edge-2023-Context-Aware-Drone-Example-Video.mp4" }
+
+# ---------------------------------------------------------------- 2022
+
+- id: figo-sigmod22
+  badge: "SIGMOD 2022"
+  venue_url: "https://2022.sigmod.org/"
+  year: 2022
+  tags: [edge]
+  title: "FiGO: Fine-Grained Query Optimization in Video Analytics"
+  authors: "Jiashen Cao, Karan Sarkar, Ramyad Hadidi, Joy Arulraj, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/cao-sigmod22.pdf" }
+    - { label: "ACM Version", url: "https://dl.acm.org/doi/10.1145/3514221.3517857" }
+
+- id: dynaadcp-dossa22
+  badge: "DOSSA 2022"
+  venue_url: "http://prism.sejong.ac.kr/dossa-4/"
+  year: 2022
+  tags: [distributed, robotics]
+  title: "DynaaDCP: Dynamic Navigation of Autonomous Agents for Distributed Capture Processing"
+  authors: "Sam Jijina, Ramyad Hadidi, Jun Chen, Zhen Jiang, Ashutosh Dhekne, Hyesoon Kim"
+  venue: "Workshop at HPCA'22"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/DOSSA4-DynaaDCP.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/DOSSA4-DynaaDCP-slides.pdf" }
+
+# ---------------------------------------------------------------- 2021
+
+- id: phd-dissertation-21
+  badge: "PhD Thesis 2021"
+  year: 2021
+  tags: [distributed, edge, robotics]
+  title: "Deploying Deep Neural Networks in Edge with Distribution"
+  authors: "Ramyad Hadidi"
+  venue: "Georgia Institute of Technology"
+  links:
+    - { label: "Georgia Tech Library", url: "http://hdl.handle.net/1853/64765" }
+  footnotes:
+    - "Blends my IROS’18, IISWC’19, DAC’19, IoTJ’20, and CSCE’23 Papers."
+    - "Most of my PhD research work never ended up in my thesis."
+
+- id: drone-tradeoffs-asplos21
+  badge: "ASPLOS 2021"
+  year: 2021
+  tags: [robotics, characterization]
+  title: "Quantifying the Design-Space Tradeoffs in Autonomous Drones"
+  authors: "Ramyad Hadidi, Bahar Asgari, Sam Jijina, Adriana Amyette, Nima Shoghi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-asplos21-drone.pdf" }
+    - { label: "Talk", url: "https://youtu.be/r7Ht2bGAqn8" }
+    - { label: "Artifact", url: "https://zenodo.org/record/4546175" }
+    - { label: "GitHub", url: "https://github.com/ramyadhadidi/ASPLOS21-Drone" }
+    - { label: "Build Guide", url: "https://ramyadhadidi.github.io/files/Drone-Build-Guide.pdf" }
+
+- id: context-aware-robots-dac21
+  badge: "DAC 2021"
+  year: 2021
+  tags: [robotics]
+  title: "Context-Aware Task Handling in Resource-Constrained Robots with Virtualization"
+  authors: "Ramyad Hadidi, Nima Shoghi, Bahar Asgari, Hyesoon Kim"
+  venue: "Late-breaking results"
+
+- id: fafnir-hpca21
+  badge: "HPCA 2021"
+  year: 2021
+  tags: [sparsity, accelerators, near-data]
+  title: "FAFNIR: Accelerating Sparse Gathering by Using Efficient Near-Memory Intelligent Reduction"
+  authors: "Bahar Asgari, Ramyad Hadidi, Jiashen Cao, Da Eun Shim, Sung-Kyu Lim, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-hpca21.pdf" }
+    - { label: "Short Video", url: "https://youtu.be/kPoT0_-fWMY" }
+
+- id: copernicus-iiswc21
+  badge: "IISWC 2021"
+  venue_url: "https://iiswc.org/iiswc2021/"
+  year: 2021
+  tags: [sparsity, hpc-graph, characterization]
+  title: "Copernicus: Characterizing the Performance Implications of Compression Formats Used in Sparse Workloads"
+  authors: "Bahar Asgari, Ramyad Hadidi, Joshua Dierberger, Charlotte Steinichen, Amaan Marfatia, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://arxiv.org/abs/2011.10932" }
+  highlights: ["Best Paper Nominee"]
+
+- id: pde-reconfigurable-tc21
+  badge: "IEEE TC 2021"
+  year: 2021
+  tags: [sparsity, accelerators, hpc-graph]
+  title: "Efficiently Solving Partial Differential Equations in a Partially Reconfigurable Specialized Hardware"
+  authors: "Bahar Asgari, Ramyad Hadidi, Tushar Krishna, Hyesoon Kim, Sudhakar Yalamanchili"
+  venue: "IEEE Transactions on Computers"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-ToC21.pdf" }
+
+# ---------------------------------------------------------------- 2020
+
+- id: collab-inference-iotj20
+  badge: "IoTJ 2020"
+  year: 2020
+  tags: [distributed, edge]
+  title: "Towards Collaborative Inferencing of Deep Neural Networks on Internet of Things Devices"
+  authors: "Ramyad Hadidi, Jiashen Cao, Michael S. Ryoo, Hyesoon Kim"
+  venue: "IEEE Internet of Things Journal"
+  links:
+    - { label: "Paper", url: "https://ieeexplore.ieee.org/document/8985265/" }
+    - { label: "Author’s Copy", url: "https://ramyadhadidi.github.io/files/hadidi_JIOT.pdf" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/1901.02537" }
+
+- id: alrescha-hpca20
+  badge: "HPCA 2020"
+  year: 2020
+  tags: [sparsity, accelerators, hpc-graph]
+  title: "ALRESCHA: A Lightweight Reconfigurable Sparse-Computation Accelerator"
+  authors: "Bahar Asgari, Ramyad Hadidi, Tushar Krishna, Hyesoon Kim, Sudhakar Yalamanchili"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-hpca20.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/asgari-slides-alrescha-HPCA20.pdf" }
+
+- id: pisces-dac20
+  badge: "DAC 2020"
+  year: 2020
+  tags: [sparsity, accelerators, robotics]
+  title: "PISCES: Power-Aware Implementation of SLAM by Customizing Efficient Sparse Algebra"
+  authors: "Bahar Asgari, Ramyad Hadidi, Nima Shoghi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-dac20.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/asgari-slides-dac20.pdf" }
+    - { label: "Video", url: "https://youtu.be/0EKu7DabkYI" }
+
+- id: ascella-date20
+  badge: "DATE 2020"
+  year: 2020
+  tags: [sparsity, accelerators, hpc-graph]
+  title: "ASCELLA: Accelerating Sparse Computation by Enabling Stream Accesses to Memory"
+  authors: "Bahar Asgari, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-date20.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/asgari-slides-date20.pdf" }
+    - { label: "Video", url: "https://youtu.be/nugat03Ae0o" }
+
+- id: meissa-iccd20
+  badge: "ICCD 2020"
+  year: 2020
+  tags: [accelerators, edge]
+  title: "MEISSA: Multiplying Matrices Efficiently in a Scalable Systolic Architecture"
+  authors: "Bahar Asgari, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-iccd20.pdf" }
+    - { label: "Video", url: "https://youtu.be/uGj3WonAbNE" }
+
+- id: systolic-array-fccm20
+  badge: "FCCM 2020"
+  year: 2020
+  tags: [accelerators, edge]
+  title: "Proposing a Fast and Scalable Systolic Array to Implement Matrix Multiplications"
+  authors: "Bahar Asgari, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/asgari-slides-fccm20.pdf" }
+    - { label: "Video", url: "https://youtu.be/UAKe5oDRKok" }
+
+- id: secure-its-arxiv20
+  badge: "arXiv 2020"
+  year: 2020
+  tags: [edge]
+  title: "Secure Location-Aware Authentication and Communication for Intelligent Transportation Systems"
+  authors: "Nima Shoghi, Ramyad Hadidi, Jaewon Lee, Jun Chen, Arthur Siqueira, Rahul Rajan, Shaan Dhawan, Pooya Shoghi, Hyesoon Kim"
+  links:
+    - { label: "arXiv", url: "https://arxiv.org/abs/2011.08936" }
+
+- id: batch-aware-uvm-asplos20
+  badge: "ASPLOS 2020"
+  year: 2020
+  tags: [hpc-graph]
+  title: "Batch-Aware Unified Memory Management in GPUs for Irregular Workloads"
+  authors: "Hyojong Kim, Jaewoong Sim, Prasun Gera, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/kim-asplos20.pdf" }
+    - { label: "Talk", url: "https://www.youtube.com/watch?v=jMfQEZNvhg8" }
+
+- id: cognitive-drone-ispass20
+  badge: "ISPASS 2020"
+  year: 2020
+  tags: [robotics, characterization]
+  title: "Understanding the Software and Hardware Stacks of a General-Purpose Cognitive Drone"
+  authors: "Sam Jijina, Adriana Amyette, Nima Shoghi, Ramyad Hadidi, Hyesoon Kim"
+  venue: "Poster"
+  links:
+    - { label: "Poster", url: "https://ramyadhadidi.github.io/files/jijina-ispass20-poster.pdf" }
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/jijina-ispass20.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+- id: cognitive-drone-cogarch20
+  badge: "CogArch 2020"
+  year: 2020
+  tags: [robotics]
+  title: "Towards a General Purpose Cognitive Drone"
+  authors: "Sam Jijina, Adriana Amyette, Ramyad Hadidi, Hyesoon Kim"
+  venue: "Workshop at HPCA'20"
+  links:
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/jijina-cogarch20-drone.pdf" }
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/jijina-cogarch20.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+# ---------------------------------------------------------------- 2019
+
+- id: edge-dnn-characterization-iiswc19
+  badge: "IISWC 2019"
+  year: 2019
+  tags: [edge, characterization]
+  title: "Characterizing the Deployment of Deep Neural Networks on Commercial Edge Devices"
+  authors: "Ramyad Hadidi, Jiashen Cao, Yilun Xie, Bahar Asgari, Tushar Krishna, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/iiswc19-edge.pdf" }
+    - { label: "EdgeBench", url: "http://hparch.gatech.edu/edgeBench" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/edgeDNN-IISWC19-website-version.pdf" }
+  highlights: ["Best Paper Nominee"]
+
+- id: robust-cdc-dac19
+  badge: "DAC 2019"
+  year: 2019
+  tags: [distributed, edge]
+  title: "Robustly Executing DNNs in IoT Systems Using Coded Distributed Computing"
+  authors: "Ramyad Hadidi, Jiashen Cao, Michael S. Ryoo, Hyesoon Kim"
+  venue: "Late-breaking results"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-dac19.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-dac-19-robustDNN.pdf" }
+
+- id: eridanus-micro19
+  badge: "IEEE Micro 2019"
+  year: 2019
+  tags: [sparsity, accelerators]
+  title: "ERIDANUS: Efficiently Running Inference of DNNs Using Systolic Arrays"
+  authors: "Bahar Asgari, Ramyad Hadidi, Hyesoon Kim, Sudhakar Yalamanchili"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-ieee-micro19.pdf" }
+
+- id: thermal-pim-jpdc19
+  badge: "JPDC 2019"
+  year: 2019
+  tags: [near-data]
+  title: "Thermal-Aware Processing-in-memory Instruction Offloading"
+  authors: "Lifeng Nai, Ramyad Hadidi, He Xiao, Hyojong Kim, Jaewoong Sim, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0743731518305938" }
+
+- id: lodestar-dac19
+  badge: "DAC 2019"
+  year: 2019
+  tags: [sparsity, accelerators]
+  title: "LODESTAR: Creating Locally-Dense CNNs for Efficient Inference on Systolic Arrays"
+  authors: "Bahar Asgari, Ramyad Hadidi, Hyesoon Kim, Sudhakar Yalamanchili"
+  venue: "Late-breaking results"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/asgari-lodestar.pdf" }
+
+- id: video-analytics-esweek19
+  badge: "ESWEEK 2019"
+  year: 2019
+  tags: [distributed, edge]
+  title: "Video Analytics From Edge To Server: Work-in-Progress"
+  authors: "Jiashen Cao, Ramyad Hadidi, Joy Arulraj, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/cao_esweek2019.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/cao-esweek-slides.pdf" }
+
+- id: slam-embedded-esweek19
+  badge: "ESWEEK 2019"
+  year: 2019
+  tags: [robotics, characterization]
+  title: "SLAM Performance on Embedded Robots"
+  authors: "Nima Shoghi, Ramyad Hadidi, Hyesoon Kim"
+  venue: "ACM Student Research Competition"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/shoghi_src_esweek.pdf" }
+  highlights: ["Mentored Undergraduate Work", "ACM SRC Bronze Winner"]
+
+- id: capella-fpl19
+  badge: "FPL 2019"
+  year: 2019
+  tags: [accelerators, distributed, edge]
+  title: "Capella: Customizing Perception for Edge Devices by Efficiently Allocating FPGAs to DNNs"
+  authors: "Younmin Bae, Ramyad Hadidi, Bahar Asgari, Jiashen Cao, Hyesoon Kim"
+  venue: "Demo"
+  links:
+    - { label: "Demo Site", url: "http://hparch.gatech.edu/fpl19" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-FPL.pdf" }
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-fpl-paper.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+- id: speech-to-text-esweek19
+  badge: "ESWEEK 2019"
+  year: 2019
+  tags: [edge]
+  title: "Enabling Speech to Text on Embedded Systems"
+  authors: "Mohan Dodda, Taejoon Park, Sayuj Shajith, Ramyad Hadidi, Hyesoon Kim"
+  venue: "ACM Student Research Competition"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/dodda_src_esweek.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+- id: collab-robots-pearc19
+  badge: "PEARC 2019"
+  year: 2019
+  tags: [distributed, robotics, characterization]
+  title: "Characterizing the Execution of Deep Neural Networks on Collaborative Robots and Edge Devices"
+  authors: "Matthew Merck, Bingyao Wang, Lixing Liu, Chunjun Jia, Arthur Siqueira, Qiusen Huang, Abhijeet Saraha, Dongsuk Lim, Jiashen Cao, Ramyad Hadidi, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-pearc.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/merck-pearc19.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+- id: edge-collab-framework-mlsys19
+  badge: "MLSys 2019"
+  year: 2019
+  tags: [distributed, edge]
+  title: "An Edge-Centric Scalable Intelligent Framework To Collaboratively Execute DNN"
+  authors: "Jiashen Cao, Fei Wu, Ramyad Hadidi, Lixing Liu, Tushar Krishna, Michael S. Ryoo, Hyesoon Kim"
+  venue: "Demo"
+  links:
+    - { label: "Demo Site", url: "http://hparch.gatech.edu//sysml" }
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-sysml.pdf" }
+  highlights: ["Mentored Undergraduate Work"]
+
+- id: robot-power-lsaf19
+  badge: "LSAF 2019"
+  year: 2019
+  tags: [distributed, robotics, characterization]
+  title: "Understanding the Power Consumption of Executing Deep Neural Networks on a Distributed Robot System"
+  authors: "Ramyad Hadidi, Jiashen Cao, Matthew Merck, Arthur Siqueira, Qiusen Huang, Abhijeet Saraha, Chunjun Jia, Bingyao Wang, Dongsuk Lim, Lixing Liu, Hyesoon Kim"
+  venue: "Workshop at ICRA'19"
+  links:
+    - { label: "Slides", url: "http://hparch.gatech.edu/papers/icra_workshop_2019.pptx" }
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-lsaf-icra19.pdf" }
+
+# ---------------------------------------------------------------- 2018
+
+- id: distributed-perception-ral18
+  badge: "RA-L/IROS 2018"
+  year: 2018
+  tags: [distributed, robotics]
+  title: "Distributed Perception by Collaborative Robots"
+  authors: "Ramyad Hadidi, Jiashen Cao, Matthew Woodward, Michael S. Ryoo, Hyesoon Kim"
+  venue: "IEEE Robotics and Automation Letters, presented at IROS'18"
+  links:
+    - { label: "Paper-(RA-L)", url: "https://ramyadhadidi.github.io/files/hadidi-ral-18.pdf" }
+    - { label: "Paper-(IROS)", url: "https://ramyadhadidi.github.io/files/hadidi-iros-18.pdf" }
+    - { label: "Spotlight", url: "https://ramyadhadidi.github.io/files/hadidi-iros-18-spotlight.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-iros-18-talk.pdf" }
+    - { label: "arXiv", url: "https://arxiv.org/abs/1802.02138" }
+
+- id: hmc-noc-ispass18
+  badge: "ISPASS 2018"
+  year: 2018
+  tags: [near-data, characterization]
+  title: "Performance Implications of NoCs on 3D-Stacked Memories: Insights from the Hybrid Memory Cube"
+  authors: "Ramyad Hadidi, Bahar Asgari, Jeffrey Young, Burhan Ahmad Mudassar, Kartikay Garg, Tushar Krishna, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-ispass.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-ispass-slides.pdf" }
+
+- id: coolpim-ipdps18
+  badge: "IPDPS 2018"
+  year: 2018
+  tags: [near-data]
+  title: "CoolPIM: Thermal-Aware Source Throttling for Efficient PIM Instruction Offloading"
+  authors: "Lifeng Nai, Ramyad Hadidi, He Xiao, Hyojong Kim, Jaewoong Sim, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/nai-coolpim.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/nai-coolpim-slides.pdf" }
+
+- id: coda-taco18
+  badge: "TACO 2018"
+  year: 2018
+  tags: [near-data]
+  title: "CODA: Enabling Co-location of Computation and Data for Multiple GPU Systems"
+  authors: "Hyojong Kim, Ramyad Hadidi, Lifeng Nai, Hyesoon Kim, Nuwan Jayasena, Yasuko Eckert, Onur Kayiran, Gabriel H. Loh"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/coda-taco18.pdf" }
+
+- id: collab-iot-request18
+  badge: "ReQuEST 2018"
+  year: 2018
+  tags: [distributed, edge]
+  title: "Real-Time Image Recognition Using Collaborative IoT Devices"
+  authors: "Ramyad Hadidi, Jiashen Cao, Matthew Woodward, Michael S. Ryoo, Hyesoon Kim"
+  venue: "Workshop at ASPLOS'18"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-request-asplos18.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-request-slides.pdf" }
+
+# ---------------------------------------------------------------- 2017
+
+- id: hmc-characterization-iiswc17
+  badge: "IISWC 2017"
+  year: 2017
+  tags: [near-data, characterization]
+  title: "Demystifying the Characteristics of 3D-Stacked Memories: A Case Study for Hybrid Memory Cube"
+  authors: "Ramyad Hadidi, Bahar Asgari, Burhan Ahmad Mudassar, Saibal Mukhopadhyay, Sudhakar Yalamanchili, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/hadidi-iiswc.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/hadidi-iiswc-slides.pdf" }
+
+- id: cairo-taco17
+  badge: "TACO 2017"
+  year: 2017
+  tags: [near-data]
+  title: "CAIRO: A Compiler-Assisted Technique for Enabling Instruction-Level Offloading of Processing-In-Memory"
+  authors: "Ramyad Hadidi, Lifeng Nai, Hyojong Kim, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/a48-hadidi.pdf" }
+
+- id: graphpim-hpca17
+  badge: "HPCA 2017"
+  year: 2017
+  tags: [near-data, hpc-graph]
+  title: "GraphPIM: Enabling Instruction-Level PIM Offloading in Graph Computing Frameworks"
+  authors: "Lifeng Nai, Ramyad Hadidi, Jaewoong Sim, Hyojong Kim, Pranith Kumar, Hyesoon Kim"
+  links:
+    - { label: "Paper", url: "https://ramyadhadidi.github.io/files/nai-graphpim.pdf" }
+    - { label: "Slides", url: "https://ramyadhadidi.github.io/files/nai-graphpim-slides.pdf" }
+    - { label: "Spotlight", url: "https://ramyadhadidi.github.io/files/nai-graphpim-slides-light.pdf" }

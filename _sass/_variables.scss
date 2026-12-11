@@ -124,6 +124,22 @@ $link-color-visited         : mix(#fff, $link-color, 25%);
 $masthead-link-color        : $primary-color;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 
+/* pills, badges, and chips (see _components.scss) */
+$maroon                     : $info-color;  // links, active filters, badge text
+$maroon-dark                : #6b1a1a;      // the active page pill
+$maroon-band                : #fbf4f3;      // tinted boxes: venue badge, CV note
+$maroon-line                : #efd9d7;
+$detail-color               : #6b7176;      // secondary text: year headings, counts, notes
+$pill-bg                    : #eeefef;
+$pill-bg-hover              : #e2e3e4;
+$chip-bg                    : #f5f5f4;
+$chip-line                  : #e2e3e4;
+$chip-text                  : #4a4e52;
+$chip-on-bg                 : #f4e8e8;      // selected tag chip: a rosier, deeper tint than the badge band
+$panel-bg                   : #fcfcfc;          /* section panels: a breath off white */
+$panel-line                 : rgba(#000, 0.06); /* panel border */
+$panel-line-hover           : rgba(#000, 0.1);
+
 
 /*
    Breakpoints
@@ -159,7 +175,7 @@ $susy: (
   math: fluid,
   output: float,
   gutter-position: after,
-  container: $large,
+  container: $x-large, // #main and the footer grow with the window up to 1280px (was a 925px box that jumped at $x-large)
   global-box-sizing: border-box,
   // debug: (
   //   image: show,

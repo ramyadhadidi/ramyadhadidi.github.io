@@ -1,0 +1,40 @@
+---
+permalink: /publications/
+title: "Publications"
+---
+{% comment %}
+  The list lives in _data/publications.yml (newest first) and the areas in
+  _data/pub_tags.yml. Each entry is rendered by _includes/publication.html;
+  assets/js/publications.js adds the year and area filters.
+{% endcomment %}
+{% assign pubs = site.data.publications %}
+{% assign years = pubs | map: "year" | join: " " | split: " " | uniq | sort | reverse %}
+
+<div class="pub-filters" hidden>
+  <div class="pub-filters__row" role="group" aria-label="Filter by year">
+    <button type="button" class="pub-filter" data-filter="year" data-value="all" aria-pressed="true">All years</button>
+    {% for y in years %}<button type="button" class="pub-filter" data-filter="year" data-value="{{ y }}" aria-pressed="false">{{ y }}</button>{% endfor %}
+  </div>
+  <div class="pub-filters__row" role="group" aria-label="Filter by area">
+    <button type="button" class="pub-filter" data-filter="area" data-value="all" aria-pressed="true">All areas</button>
+    {% for t in site.data.pub_tags %}<button type="button" class="pub-filter" data-filter="area" data-value="{{ t.id }}" title="{{ t.description | escape }}" aria-pressed="false">{{ t.label }}</button>{% endfor %}
+  </div>
+  <p class="pub-status"><span class="pub-count" aria-live="polite">{{ pubs.size }} publications</span><button type="button" class="pub-reset" data-filter-reset hidden>show all</button></p>
+</div>
+
+<div data-pubs>
+{% for y in years %}
+  <section class="pub-year" id="y{{ y }}">
+    <h2 class="pub-year__title">{{ y }}</h2>
+    <ol class="pub-list">
+      {% for pub in pubs %}{% assign py = pub.year | append: "" %}{% if py == y %}{% include publication.html pub=pub %}{% endif %}{% endfor %}
+    </ol>
+  </section>
+{% endfor %}
+</div>
+<p class="pub-empty" hidden>No publications match these filters.</p>
+
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>
+
+<!-- > “It is one thing to stand on the comfortable ground of placid inaction and put forth words of cynical wisdom,
+> and another to plunge into the work itself and through strenuous experience earn the right to express strong conclusions.” ― John D. Rockefeller` -->

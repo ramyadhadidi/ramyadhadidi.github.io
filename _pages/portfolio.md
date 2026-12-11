@@ -4,62 +4,40 @@ title: "Portfolio"
 redirect_from:
   - /research
   - /teaching
+  - /undergraduate_research
 ---
-
-
-<!-- --------------------------------------- -->
-<!-- --------------------------------------- -->
-<!-- --------------------------------------- -->
-
-# Invited Talks / Panels {#invited-talks}
-
-* [__YArch'26__](https://yarch2026.epfl.ch/), 8th Young Architect Workshop in conjunction with ISCA 2026,  
-  _Panel_, Demystifying Grad School, Raleigh, NC, June 2026.
-
-* [__ReLAMP @ MICRO'25__](https://freddygabbay.github.io/ReLAMP-MICRO/), Efficient Microarchitectures for Resilient Large Model Processing Workshop in conjunction with MICRO 2025,  
-  “From KV Caches to Tensor Cores: Practical Unstructured Sparsity for LLM Inference.” Seoul, South Korea, October 2025.
-
-* [__DOSSA-6 @ ISCA'24__](http://prism.sejong.ac.kr/dossa-6/), Sixth International Workshop on Domain Specific System Architecture in conjunction with ISCA 2024,  
-  “On-Device Computing: Rain AI’s Mission for Energy-Efficient AI Hardware.” Buenos Aires, Argentina, June 2024.
-
-* [__UCI IAP Workshop__](https://www.industry-academia.org/uci-2024.html), UC Irvine Industry-Academia Partnership Workshop,  
-  “On-Device Computing: Rain AI’s Mission for Energy-Efficient AI Hardware.” Irvine, CA, May 2024. [[video]](https://vimeo.com/showcase/10699125?video=943465496)
-
-* [__AMD__](https://www.amd.com/en.html), AMD Tech Talk,  
-  “Harnessing the Power of Edge Systems in a Data-Driven World.” February 2024.
-
-* [__DARPA ERI 2.0 Summit__](https://eri-summit.darpa.mil/), Novel Architectures for Neuro-Symbolic Computation Workshop,  
-  “Towards Intelligent Edge Devices.” Seattle, WA, August 2023.
-
-* [__DARPA ERI 2.0 Summit__](https://eri-summit.darpa.mil/), Novel Architectures for Neuro-Symbolic Computation Workshop,  
-  _Panel_, Seattle, WA, August 2023.
-
-* [__University of Illinois Urbana-Champaign__](https://cs.illinois.edu/), Department of Computer Science,  
-  “Harnessing the Power of Edge Systems in a Data-Driven World.” Urbana, IL, May 2023.
-
-* [__Johns Hopkins University__](https://engineering.jhu.edu/ece/), Whiting School of Engineering,  
-  “Dealing with Data Deluge in Edge Systems.” Baltimore, MD, March 2022.
-
-* [__Princeton University__](https://ece.princeton.edu/), Department of Electrical and Computer Engineering,  
-  “Dealing with Data Deluge in Edge Systems.” Princeton, NJ, March 2022.
-
-* [__University of Southern California (USC)__](https://minghsiehece.usc.edu/), Department of Electrical and Computer Engineering,  
-  “Dealing with Data Deluge in Edge Systems.” Los Angeles, CA, February 2022.
-
-* [__Pennsylvania State University__](https://www.eecs.psu.edu/), Department of Electrical Engineering and Computer Science,  
-  “How to Deal with Heavy Computations in the Edge?” University Park, PA, February 2021.
-
-* [__Georgia Institute of Technology__](https://www.cc.gatech.edu/), Department of Computer Science,  
-  “How to Deal with Heavy Computations in the Edge?” Atlanta, GA, February 2021.
-
+<nav aria-label="Sections on this page"><ul class="section-nav">
+<li><a href="#invited-talks">Invited Talks</a></li>
+<li><a href="#patents">Patents</a></li>
+<li><a href="#service">Service</a></li>
+<li><a href="#academic-research">Academic Research</a></li>
+<li><a href="#teaching">Teaching</a></li>
+<li><a href="#undergraduate-research">Undergraduate Research</a></li>
+</ul></nav>
 
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 
-<hr>
+<section class="panel" markdown="1">
 
-# Patents {#patents}
+## Invited Talks / Panels {#invited-talks}
+
+<ol class="talk-list">
+{%- for talk in site.data.talks %}
+{% include talk.html talk=talk %}
+{%- endfor %}
+</ol>
+
+</section>
+
+<!-- --------------------------------------- -->
+<!-- --------------------------------------- -->
+<!-- --------------------------------------- -->
+
+<section class="panel" markdown="1">
+
+## Patents {#patents}
 
 <small>_All patents listed below are assigned to __OpenAI__. Listed here for informational purposes only._</small>
 
@@ -79,14 +57,15 @@ redirect_from:
 5. System and Method to Optimize Softmax in Attention-Based Intelligence. <small>May 2024</small>
 6. System and Method for Fast and Sparse Dot-Product Computations. <small>May 2024</small>
 
+</section>
 
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 
-<hr>
+<section class="panel" markdown="1">
 
-# Service {#service}
+## Service {#service}
 
 ### Organization Committee
 - [HPDC 2027](https://hpdc.sci.utah.edu/2027/), Workshops and Tutorials Co-Chair
@@ -119,6 +98,7 @@ redirect_from:
 - [ISCA 2022](https://iscaconf.org/isca2022/), External Review Committee
 - [ASPLOS 2022](https://asplos-conference.org/asplos2022/index.html), External Review Committee
 - Georgia Tech ArchiTECH 2016, Organization Committee
+{: .two-col}
 
 ### Journal Reviewer
 - [ACM Transactions on Architecture and Code Optimization](https://dl.acm.org/journal/taco)
@@ -141,6 +121,7 @@ redirect_from:
 - [IEEE Transactions on Vehicular Technology](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=25)
 - [IEEE/ACM Transactions on Networking](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=90)
 - [Springer Journal of Supercomputing](https://www.springer.com/journal/11227)
+{: .two-col}
 
 ### Submission Co-Chair
 - [MICRO Top Picks 2020](https://ieeexplore.ieee.org/document/9441012)
@@ -151,14 +132,15 @@ redirect_from:
 - Student Volunteer, PACT’20 (IEEE/ACM), 2020
 - Student Chaperone, PhD Visit Days (Georgia Tech), 2015
 
+</section>
 
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 
-<hr>
+<section class="panel" markdown="1">
 
-# Academic Research {#academic-research}
+## Academic Research {#academic-research}
 
 During my PhD studies, my research primarily focused on the field of computer science, with a particular emphasis on managing data in edge systems. I strived to establish guidelines that navigate the trade-offs between hardware and software for the next generation of these systems. To effectively address the unique constraints presented by edge systems, my work involved the development of innovative machine learning techniques and the exploitation of hardware-software synergy.
 
@@ -166,15 +148,17 @@ During my PhD studies, my research primarily focused on the field of computer sc
 <sup>
 [__[Overview of my PhD Research]__](https://ramyadhadidi.github.io/files/overview-website.pdf)
 [Last updated Jan. 2024]
-<sup>
+</sup>
+
+</section>
 
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 
-<hr>
+<section class="panel" markdown="1">
 
-# Teaching {#teaching}
+## Teaching {#teaching}
 
 My teaching journey began in high school, where seniors passed on knowledge for the astronomy Olympiad, covering integrals, advanced calculus, differential equations, astrophysics, cosmology, thermodynamics, and much of the undergraduate physics curriculum.
 
@@ -185,17 +169,23 @@ While pursuing my PhD at Georgia Tech, I served as **TA for 3 courses** and as *
   * Summer 2020: __Instructor__, Georgia Tech, [CS4290 Advanced Computer Organization](http://hparch.gatech.edu/courses/summer20/cs4290/)
   * Summer 2019: __Instructor__, Georgia Tech, [CS4290 Advanced Computer Organization](http://hparch.gatech.edu/courses/summer19/cs4290/)
 
+</section>
+
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 <!-- --------------------------------------- -->
 
-<hr>
+<section class="panel" markdown="1">
 
-# Undergraduate Research {#undergraduate-research}
+## Undergraduate Research {#undergraduate-research}
 
-I enjoyed working closely with **more then 40** of our talented undergraduate students during my PhD. Together, we achieved significant milestones and our collaborative efforts resulted in several publications. You can find the main website here, [HPArch Undergraduate Research](https://sites.gatech.edu/hparch/undergraduate-research/), although please note that it is no longer actively maintained. Feel free to explore the exciting final demos from our one or two semesters of hard work: 
-[[SysML'19]](https://hparch.gatech.edu/sysml)
-[[FPL'19]](https://hparch.gatech.edu/fpl19/)
-[[Summer'19]](https://photos.google.com/share/AF1QipPNdPhg9Qt0h07SJiktzPoYjvCSOcMX14fIt4m8AwveYUKsK2nHhYzdHQCWOf_WcA?key=M3JVWHJmUEVuajE2UWFqa0pVVDl1UDlsYlhiZ2ln)
-[[Spring'20-1]](https://www.youtube.com/watch?v=-_pJuwXOrnw)
-[[Spring'20-2]](https://www.youtube.com/watch?v=sBywdcMniW4&t=1s)
+I enjoyed working closely with **more than 40** of our talented undergraduate students during my PhD. Together, we achieved significant milestones and our collaborative efforts resulted in several publications. You can find the main website here, [HPArch Undergraduate Research](https://sites.gatech.edu/hparch/undergraduate-research/), although please note that it is no longer actively maintained. Feel free to explore the exciting final demos from our one or two semesters of hard work:
+
+[SysML'19](https://hparch.gatech.edu/sysml)
+[FPL'19](https://hparch.gatech.edu/fpl19/)
+[Summer'19](https://photos.google.com/share/AF1QipPNdPhg9Qt0h07SJiktzPoYjvCSOcMX14fIt4m8AwveYUKsK2nHhYzdHQCWOf_WcA?key=M3JVWHJmUEVuajE2UWFqa0pVVDl1UDlsYlhiZ2ln)
+[Spring'20-1](https://www.youtube.com/watch?v=-_pJuwXOrnw)
+[Spring'20-2](https://www.youtube.com/watch?v=sBywdcMniW4&t=1s)
+{: .link-chips}
+
+</section>

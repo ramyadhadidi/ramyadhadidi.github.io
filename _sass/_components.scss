@@ -1,0 +1,727 @@
+/* ==========================================================================
+   COMPONENTS
+   One small visual vocabulary shared by every page:
+   - pill:  gray box with a 6px radius (masthead pages, portfolio sections);
+            dark red when it marks the page you are on
+   - badge: tinted dark-red box (venue on publications, the CV note)
+   - chip:  small rounded tag (publication filters and tags, demo links)
+   - card:  outlined box with a 8px radius (home page, selected work)
+   - panel: one soft gray box per section (portfolio, CV)
+   ========================================================================== */
+
+/* Ubuntu regular is loaded in academicons.css; the medium weight is used
+   deliberately for names, titles, and badges. */
+@font-face {
+  font-family: "Ubuntu Medium";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/ubuntu-v21-latin-500.woff2") format("woff2");
+}
+
+%medium {
+  font-family: "Ubuntu Medium", $global-font-family;
+  font-weight: 500;
+}
+
+/* The theme loads only Ubuntu regular, so **bold** in Markdown rendered as
+   plain text. Content emphasis uses the medium face instead. */
+.page__content {
+  b,
+  strong {
+    @extend %medium;
+  }
+}
+
+/* Headings: the theme asks for bold, a face that is not loaded. Chrome then
+   shows regular and Safari paints a fake bold, so the site looked different
+   per browser. Only the two real faces are used: large headings rank by size
+   in the regular face, small ones by the medium face, and no browser may fake
+   a bold (synthetic italics are still allowed). */
+html {
+  font-synthesis: style;
+}
+
+h1,
+h2 {
+  font-weight: 400;
+}
+
+h3,
+h4,
+h5,
+h6,
+.sidebar .author__name,
+.page__content .pub-year__title,
+.page__content th {
+  @extend %medium;
+}
+
+%pill {
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  background: $pill-bg;
+  color: $text-color;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.15s, color 0.15s, box-shadow 0.15s;
+
+  &:hover {
+    background: $pill-bg-hover;
+    color: $text-color;
+    text-decoration: none;
+  }
+
+  &.is-active,
+  &.is-active:hover {
+    background: $maroon-dark;
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba($maroon, 0.15), 0 0 12px rgba($maroon, 0.35);
+  }
+}
+
+%badge {
+  @extend %medium;
+  border: 1px solid $maroon-line;
+  border-radius: 5px;
+  background: $maroon-band;
+  color: $maroon;
+}
+
+%chip {
+  display: inline-block;
+  margin: 0;
+  padding: 0.1em 0.6em;
+  border: 1px solid $chip-line;
+  border-radius: 999px;
+  background: $chip-bg;
+  color: $chip-text;
+  font-family: $global-font-family;
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+
+/*
+   Section pills: in-page navigation at the top of long pages (portfolio)
+   ========================================================================== */
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 2em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+
+  a {
+    @extend %pill;
+    display: block;
+    font-size: 0.85em;
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .page__content .section-nav {
+    gap: 0.3rem;
+    margin-bottom: 1.5em;
+
+    a {
+      padding: 0.2rem 0.55rem;
+      font-size: 0.8em;
+    }
+  }
+}
+
+/* anchors (section pills, deep links to papers) land level with the sidebar photo */
+.page__content [id] {
+  scroll-margin-top: 2rem;
+}
+
+/* a panel title also clears the panel's padding and border, so the box lands there */
+.page__content .panel > [id]:first-child {
+  scroll-margin-top: 3.2rem;
+}
+
+/* the first block of a page starts level with the sidebar photo (desktop),
+   or one even gap under the author links (smaller screens) */
+.page__content > :first-child {
+  margin-top: 0;
+}
+
+@include breakpoint(max-width ($large - 0.02px)) {
+  .sidebar {
+    margin-bottom: 2em;
+  }
+}
+
+
+/*
+   Panels: wrap a section in <section class="panel" markdown="1"> ... </section>
+   ========================================================================== */
+
+.page__content .panel {
+  margin: 1.25em 0;
+  padding: 1.15em 1.45em 0.35em;
+  border: 1px solid $panel-line;
+  border-radius: 12px;
+  background: $panel-bg;
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+
+  /* mouse only, so the shade does not stick after a tap on phones */
+  @media (hover: hover) {
+    &:hover {
+      border-color: $panel-line-hover;
+      background: #fff;
+      box-shadow: 0 1px 2px rgba(#000, 0.03), 0 8px 24px -6px rgba(#000, 0.08);
+    }
+  }
+
+  > :first-child {
+    margin-top: 0;
+  }
+
+  /* the section title: a dark-red hairline that fades out is the only accent */
+  > h1:first-child,
+  > h2:first-child {
+    margin-bottom: 0.8em;
+    padding-bottom: 0.4em;
+    border-bottom: 0;
+    background: linear-gradient(to right, rgba($maroon, 0.45), rgba($maroon, 0.12) 45%, rgba($maroon, 0) 90%) left bottom / 100% 1px no-repeat;
+    font-size: $type-size-4;
+  }
+
+  h3 {
+    margin-top: 1.4em;
+  }
+
+  img {
+    border-radius: 6px;
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .page__content .panel {
+    margin: 1em 0;
+    padding: 0.9em 1em 0.2em;
+
+    /* the panel already indents, so lists keep only room for the marker */
+    > ul,
+    > ol:not(.talk-list) {
+      padding-left: 1.25rem;
+    }
+  }
+}
+
+
+/*
+   Long lists and small print (portfolio)
+   ========================================================================== */
+
+/* add {: .two-col} under a long Markdown list (committees, journals) */
+.page__content .two-col {
+  font-size: 0.92em;
+
+  @include breakpoint($medium) {
+    columns: 18.5em 2; /* two columns only when each can be ~270px wide: one column next to the desktop sidebar up to a ~1115px window */
+    column-gap: 2.5em;
+  }
+
+  li {
+    margin-bottom: 0.3em;
+    break-inside: avoid;
+  }
+}
+
+/* dates after patents and similar details */
+.page__content li small {
+  margin-left: 0.2em;
+  color: $detail-color;
+}
+
+/* a small that starts its own line lines up with the item text */
+.page__content li br + small {
+  margin-left: 0;
+}
+
+/* add {: .link-chips} under a paragraph of links */
+.page__content .link-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+
+  a {
+    @extend %chip;
+    padding: 0.15em 0.75em;
+    color: $maroon;
+    font-size: 0.85em;
+    text-decoration: none;
+
+    &:hover {
+      border-color: $maroon;
+      text-decoration: none;
+    }
+  }
+}
+
+
+/*
+   Home: last entries and selected work
+   ========================================================================== */
+
+.page__content .entry-list {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 4.4em minmax(0, 1fr);
+    gap: 0.6em;
+    margin: 0 0 0.4em;
+  }
+
+  /* the column grows with the window, so keep a long title from ending on one word */
+  a {
+    text-wrap: pretty;
+  }
+}
+
+.page__content .entry-list__date {
+  color: $detail-color;
+  font-variant-numeric: tabular-nums;
+}
+
+.page__content .work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75em;
+  margin: 0.25em 0 1em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+}
+
+.page__content .work-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0.8em 1em 0.75em;
+  border: 1px solid $chip-line;
+  border-radius: 8px;
+  color: $text-color;
+  text-decoration: none;
+  transition: background-color 0.15s, border-color 0.15s;
+
+  &:hover {
+    border-color: $maroon-line;
+    background: $maroon-band;
+    color: $text-color;
+    text-decoration: none;
+  }
+}
+
+.work-card__title {
+  @extend %medium;
+  font-size: 0.95em;
+}
+
+.work-card__text {
+  margin: 0.2em 0 0.7em;
+  color: $detail-color;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.work-card__cta {
+  @extend %medium;
+  margin-top: auto;
+  color: $maroon;
+  font-size: 0.8em;
+}
+
+@include breakpoint(max-width $small) {
+  .page__content .work-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/*
+   Page note: a small tinted box above the content ("My single-page CV")
+   ========================================================================== */
+
+.page__content .page-note {
+  @extend %badge;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0 0 0.25em;
+  padding: 0.35em 0.9em;
+  color: $text-color;
+  font-size: 0.9em;
+}
+
+
+/*
+   Publications: filters
+   ========================================================================== */
+
+.pub-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45em;
+  margin: 0 0 1.25em;
+  scroll-margin-top: 2rem;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.pub-filters__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+}
+
+.pub-filter {
+  @extend %chip;
+  padding: 0.2em 0.75em;
+  font-size: 0.8em;
+  cursor: pointer;
+
+  /* mouse only, so a tapped chip does not keep the hover colour on phones */
+  @media (hover: hover) {
+    &:hover {
+      border-color: $maroon;
+      color: $maroon;
+    }
+  }
+
+  &[aria-pressed="true"] {
+    border-color: $maroon;
+    background: $maroon;
+    color: #fff;
+  }
+}
+
+.page__content .pub-status {
+  margin: 0.15em 0 0;
+  color: $detail-color;
+  font-size: 0.85em;
+}
+
+.pub-reset {
+  margin: 0 0 0 0.35em;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: $maroon;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.page__content .pub-empty {
+  color: $detail-color;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+
+/*
+   Publications and talks: a venue box on the left, details on the right
+   ========================================================================== */
+
+.page__content {
+
+  .pub-year[hidden] {
+    display: none;
+  }
+
+  .pub-year__title {
+    margin: 1.4em 0 0.75em;
+    color: $detail-color;
+    font-size: 1.05em;
+  }
+
+  .pub-list,
+  .talk-list {
+    margin: 0 0 1em;
+    padding: 0;
+    list-style: none;
+  }
+
+  .pub,
+  .talk {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9em;
+    margin: 0 0 1.15em;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .pub__badge,
+  .talk__badge {
+    @extend %badge;
+    flex: 0 0 9.8em;
+    margin-top: 0.15em;
+    padding: 0.28em 0.3em;
+    font-size: 0.72em;
+    line-height: 1.3;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  a.pub__badge:hover,
+  a.talk__badge:hover {
+    border-color: $maroon;
+    text-decoration: none;
+  }
+
+  .pub__body,
+  .talk__body {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .pub__title,
+  .talk__title {
+    @extend %medium;
+    color: $text-color;
+    line-height: 1.35;
+  }
+
+  .pub__authors,
+  .pub__venue,
+  .talk__meta {
+    font-size: 0.92em;
+  }
+
+  .pub__me {
+    @extend %medium;
+    font-style: italic;
+  }
+
+  .pub__venue,
+  .talk__meta {
+    color: $detail-color;
+  }
+
+  .talk__sep {
+    margin: 0 0.15em;
+  }
+
+  .talk__nowrap {
+    white-space: nowrap;
+  }
+
+  .pub__links,
+  .talk__links {
+    font-size: 0.78em;
+    line-height: 1.7;
+
+    a {
+      @extend %medium;
+    }
+  }
+
+  .pub__sep {
+    margin: 0 0.35em;
+    color: $detail-color;
+  }
+
+  .pub__links > a:last-of-type {
+    margin-right: 0.6em;
+  }
+
+  .pub__highlight {
+    @extend %medium;
+    margin-right: 0.6em;
+    color: $text-color;
+    white-space: nowrap;
+  }
+
+  .pub__footnote {
+    margin: 0;
+    color: $detail-color;
+    font-size: 0.78em;
+  }
+
+  .pub__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em;
+    margin-top: 0.35em;
+  }
+
+  .pub-tag {
+    @extend %chip;
+    font-size: 0.72em;
+    cursor: pointer;
+
+    // hover gets a lighter ring, so a full maroon ring only ever means "selected"
+    @media (hover: hover) {
+      &:hover {
+        border-color: mix($maroon, $chip-line, 45%);
+        color: $maroon;
+      }
+    }
+
+    // selected: a maroon outline carries the state, and the rosier tint keeps it apart from the venue badge.
+    // Comes after :hover, so hovering a selected chip keeps its full ring.
+    &.is-on {
+      border-color: $maroon;
+      background: $chip-on-bg;
+      color: $maroon;
+    }
+
+    &:disabled {
+      cursor: default;
+      border-color: $chip-line;
+      background: $chip-bg;
+      color: $chip-text;
+    }
+  }
+}
+
+/* phones: smaller filter pills, and the badge sits above the title instead of taking a column */
+@include breakpoint(max-width $small) {
+  .pub-filters__row {
+    gap: 0.3em;
+  }
+
+  .pub-filter {
+    padding: 0.15em 0.6em;
+    font-size: 0.75em;
+  }
+
+  .page__content {
+    .pub,
+    .talk {
+      flex-direction: column;
+      gap: 0.3em;
+    }
+
+    .pub__badge,
+    .talk__badge {
+      flex: none;
+      margin-top: 0;
+      padding: 0.15em 0.6em;
+    }
+
+    /* paper links are the main tap targets: keep wrapped rows apart */
+    .pub__links,
+    .talk__links {
+      line-height: 2;
+    }
+  }
+}
+
+
+/*
+   Author links on small screens: a row of outlined boxes under the name
+   instead of the "Info" dropdown (desktop keeps the vertical list)
+   ========================================================================== */
+
+/* matches the sidebar's own $large breakpoint without a 1px gap */
+@include breakpoint(max-width ($large - 0.02px)) {
+  .author__urls-wrapper {
+    display: block;
+    margin-top: 0.8em;
+    cursor: auto;
+
+    button {
+      display: none;
+    }
+  }
+
+  .author__urls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    li {
+      margin: 0;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3em;
+      margin: 0;
+      padding: 0.15rem 0.65rem;
+      border: 1px solid $light-gray;
+      border-radius: 999px;
+      background: #fff;
+      color: $text-color;
+      font-size: 0.75rem;
+      line-height: 1.6;
+
+      &:hover {
+        border-color: $maroon;
+        color: $maroon;
+        text-decoration: none;
+      }
+    }
+
+    .fa-fw,
+    .ai-fw {
+      width: auto;
+    }
+  }
+}
+
+
+/*
+   Focus: one dark-red ring on links and buttons, for keyboard users. It
+   replaces the theme's orange outline (%tab-focus in _mixins.scss), which sat
+   inside the box and stayed on a link after a mouse click. Browsers without
+   :focus-visible skip the second rule and keep the ring.
+   ========================================================================== */
+
+a:focus,
+button:focus {
+  outline: 2px solid rgba($maroon, 0.55);
+  outline-offset: 2px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+  outline: 0;
+}

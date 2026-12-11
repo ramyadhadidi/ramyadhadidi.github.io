@@ -25,3 +25,6 @@ group :jekyll_plugins do
   gem "jekyll-feed"
   gem 'jekyll-sitemap'
 end
+
+# Ruby 3+ no longer bundles webrick, which `jekyll serve` needs (GitHub Pages ignores this file)
+gem "webrick", "~> 1.8"

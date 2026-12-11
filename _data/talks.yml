@@ -1,0 +1,106 @@
+# Invited talks and panels, newest first. Rendered on the portfolio page by
+# _includes/talk.html, in the same layout as the publications list.
+#
+#   badge:  short host + year, shown in the box on the left (links to url)
+#   url:    page of the event or host
+#   title:  talk title (leave out for a panel without one)
+#   panel:  true for panels; the title then reads "Panel: <title>"
+#   event:  full event or host name
+#   place:  city (optional)
+#   date:   month and year
+#   links:  extra links, e.g. a recording: [{ label, url }]
+#
+# Text is printed as-is, so use typographic quotes and apostrophes (’).
+
+- badge: "YArch 2026"
+  url: "https://yarch2026.epfl.ch/"
+  panel: true
+  title: "Demystifying Grad School"
+  event: "YArch’26, 8th Young Architect Workshop in conjunction with ISCA 2026"
+  place: "Raleigh, NC"
+  date: "June 2026"
+
+- badge: "ReLAMP 2025"
+  url: "https://freddygabbay.github.io/ReLAMP-MICRO/"
+  title: "From KV Caches to Tensor Cores: Practical Unstructured Sparsity for LLM Inference"
+  event: "ReLAMP @ MICRO’25, Efficient Microarchitectures for Resilient Large Model Processing Workshop in conjunction with MICRO 2025"
+  place: "Seoul, South Korea"
+  date: "October 2025"
+
+- badge: "DOSSA 2024"
+  url: "http://prism.sejong.ac.kr/dossa-6/"
+  title: "On-Device Computing: Rain AI’s Mission for Energy-Efficient AI Hardware"
+  event: "DOSSA-6 @ ISCA’24, Sixth International Workshop on Domain Specific System Architecture in conjunction with ISCA 2024"
+  place: "Buenos Aires, Argentina"
+  date: "June 2024"
+
+- badge: "UC Irvine 2024"
+  url: "https://www.industry-academia.org/uci-2024.html"
+  title: "On-Device Computing: Rain AI’s Mission for Energy-Efficient AI Hardware"
+  event: "UCI IAP Workshop, UC Irvine Industry-Academia Partnership Workshop"
+  place: "Irvine, CA"
+  date: "May 2024"
+  links:
+    - { label: "Video", url: "https://vimeo.com/showcase/10699125?video=943465496" }
+
+- badge: "AMD 2024"
+  url: "https://www.amd.com/en.html"
+  title: "Harnessing the Power of Edge Systems in a Data-Driven World"
+  event: "AMD Tech Talk"
+  date: "February 2024"
+
+- badge: "DARPA 2023"
+  url: "https://eri-summit.darpa.mil/"
+  title: "Towards Intelligent Edge Devices"
+  event: "DARPA ERI 2.0 Summit, Novel Architectures for Neuro-Symbolic Computation Workshop"
+  place: "Seattle, WA"
+  date: "August 2023"
+
+- badge: "DARPA 2023"
+  url: "https://eri-summit.darpa.mil/"
+  panel: true
+  event: "DARPA ERI 2.0 Summit, Novel Architectures for Neuro-Symbolic Computation Workshop"
+  place: "Seattle, WA"
+  date: "August 2023"
+
+- badge: "UIUC 2023"
+  url: "https://cs.illinois.edu/"
+  title: "Harnessing the Power of Edge Systems in a Data-Driven World"
+  event: "University of Illinois Urbana-Champaign, Department of Computer Science"
+  place: "Urbana, IL"
+  date: "May 2023"
+
+- badge: "JHU 2022"
+  url: "https://engineering.jhu.edu/ece/"
+  title: "Dealing with Data Deluge in Edge Systems"
+  event: "Johns Hopkins University, Whiting School of Engineering"
+  place: "Baltimore, MD"
+  date: "March 2022"
+
+- badge: "Princeton 2022"
+  url: "https://ece.princeton.edu/"
+  title: "Dealing with Data Deluge in Edge Systems"
+  event: "Princeton University, Department of Electrical and Computer Engineering"
+  place: "Princeton, NJ"
+  date: "March 2022"
+
+- badge: "USC 2022"
+  url: "https://minghsiehece.usc.edu/"
+  title: "Dealing with Data Deluge in Edge Systems"
+  event: "University of Southern California (USC), Department of Electrical and Computer Engineering"
+  place: "Los Angeles, CA"
+  date: "February 2022"
+
+- badge: "Penn State 2021"
+  url: "https://www.eecs.psu.edu/"
+  title: "How to Deal with Heavy Computations in the Edge?"
+  event: "Pennsylvania State University, Department of Electrical Engineering and Computer Science"
+  place: "University Park, PA"
+  date: "February 2021"
+
+- badge: "Georgia Tech 2021"
+  url: "https://www.cc.gatech.edu/"
+  title: "How to Deal with Heavy Computations in the Edge?"
+  event: "Georgia Institute of Technology, Department of Computer Science"
+  place: "Atlanta, GA"
+  date: "February 2021"

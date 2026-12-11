@@ -42,7 +42,8 @@ $(document).ready(function(){
   });
 
   // init smooth scroll
-  $("a").smoothScroll({offset: -20});
+  // section pills (portfolio) jump natively so the URL hash updates and focus moves
+  $("a").smoothScroll({offset: -20, excludeWithin: [".section-nav"]});
 
   // add lightbox class to all image links
   $("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").addClass("image-popup");

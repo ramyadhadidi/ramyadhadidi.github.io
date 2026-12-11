@@ -1,5 +1,10 @@
-# main links links
+# main links (the masthead pills)
+# active_for: extra page URLs that should highlight the pill
 main:
+  - title: "Home"
+    url: /
+    active_for: ["/more_about_me"]
+
   - title: "Publications"
     url: /publications/
 

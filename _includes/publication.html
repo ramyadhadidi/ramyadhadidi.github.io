@@ -1,0 +1,14 @@
+{% comment %}
+  One publication from _data/publications.yml. Usage: {% include publication.html pub=pub %}
+{% endcomment %}{% assign pub = include.pub %}
+<li class="pub" id="{{ pub.id }}" data-year="{{ pub.year }}" data-tags="{{ pub.tags | join: ' ' }}">
+  {% if pub.venue_url %}<a class="pub__badge" href="{{ pub.venue_url }}">{{ pub.badge }}</a>{% else %}<span class="pub__badge">{{ pub.badge }}</span>{% endif %}
+  <div class="pub__body">
+    <span class="pub__title">{{ pub.title }}</span>
+    <span class="pub__authors">{{ pub.authors | replace: "Ramyad Hadidi", '<em class="pub__me">Ramyad Hadidi</em>' }}</span>
+    {% if pub.venue %}<span class="pub__venue">{{ pub.venue | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}
+    {% if pub.links or pub.highlights %}<span class="pub__links">{% for l in pub.links %}{% unless forloop.first %}<span class="pub__sep" aria-hidden="true">|</span>{% endunless %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endfor %}{% for h in pub.highlights %}<span class="pub__highlight">[{{ h }}]</span>{% endfor %}</span>{% endif %}
+    {% for f in pub.footnotes %}<p class="pub__footnote">* {{ f }}</p>{% endfor %}
+    {% if pub.tags %}<span class="pub__tags">{% for t in pub.tags %}{% assign tag = site.data.pub_tags | where: "id", t | first %}<button type="button" class="pub-tag" data-value="{{ t }}" disabled>{{ tag.label | default: t }}</button>{% endfor %}</span>{% endif %}
+  </div>
+</li>

@@ -1,0 +1,38 @@
+# Research areas for /publications/: the order here is the order of the area filter row.
+# A paper lists area ids under `tags` in _data/publications.yml.
+
+- id: llm
+  label: "LLM Inference"
+  description: "Serving large language models efficiently: KV-cache and weight sparsity, sparse tensor cores, offloading, 3D-DRAM inference silicon, and prefill/decode disaggregation."
+
+- id: sparsity
+  label: "Sparsity"
+  description: "Turning sparse data into speedups: sparse formats, SpMV/SpGEMM and PDE accelerators, pruned and locally-dense networks, and unstructured sparsity in LLMs."
+
+- id: accelerators
+  label: "Accelerators"
+  description: "Domain-specific and reconfigurable hardware: systolic arrays, sparse and PDE accelerators, FPGA designs, sparse tensor cores, and 3D-DRAM inference silicon."
+
+- id: near-data
+  label: "Near-Data & 3D Memory"
+  description: "Computing where the data lives and the 3D-stacked memories behind it: PIM offloading, Hybrid Memory Cube characterization, thermal-aware PIM, near-memory reduction, and 3D-DRAM accelerators."
+
+- id: hpc-graph
+  label: "HPC & Graph"
+  description: "Scientific computing, graph analytics and irregular workloads: PDE and sparse scientific kernels, graph PIM, GPU memory for irregular workloads, and ML for science."
+
+- id: distributed
+  label: "Distributed Inference"
+  description: "Splitting DNN inference across devices, agents or hardware pools: collaborative IoT and robot inference, low-communication parallelization, coded distributed computing, and LLM prefill/decode disaggregation."
+
+- id: edge
+  label: "Edge AI & IoT"
+  description: "Running DNNs on resource-constrained edge and IoT devices: edge characterization, FPGA perception, speech and video analytics, robust IoT inference, and connected systems."
+
+- id: robotics
+  label: "Robotics & Drones"
+  description: "Computing for autonomous drones and mobile robots: drone design-space tradeoffs, cognitive drones, SLAM, multi-robot perception and power, and real-time task handling."
+
+- id: characterization
+  label: "Characterization"
+  description: "Measuring, profiling and modeling real systems to quantify tradeoffs: HMC and edge-device studies, drone and SLAM profiles, sparse-format and sparse-accelerator analysis, GPU benchmark reconstruction, and disaggregation modeling."

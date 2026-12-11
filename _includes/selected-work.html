@@ -1,0 +1,7 @@
+{% comment %} The "Selected Work" cards on the home page, from the page's feature_row front matter (title, excerpt, url, btn_label). {% endcomment %}{% include base_path %}
+<ul class="work-grid">
+{%- for f in page.feature_row %}
+  {%- if f.url contains "://" %}{% assign f_url = f.url %}{% else %}{% assign f_url = f.url | prepend: base_path %}{% endif %}
+  <li><a class="work-card" href="{{ f_url }}"><span class="work-card__title">{{ f.title }}</span><span class="work-card__text">{{ f.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span><span class="work-card__cta">{{ f.btn_label | default: "Learn more" }} <span aria-hidden="true">→</span></span></a></li>
+{%- endfor %}
+</ul>

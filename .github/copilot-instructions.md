@@ -16,7 +16,7 @@
 ## Content Architecture
 - There is no `_posts`; long-form writing lives under `_pages/entries/` and is listed by `_pages/entries.md`, which sorts `site.pages` by `date`—every entry file needs `date`, `permalink`, and usually `author_profile: false`.
 - Top-level navigation comes from `_data/navigation.yml`; update that file instead of hard-coding menus.
-- Rich pages like `publications`, `portfolio`, and `cv` are Markdown with custom HTML; respect existing formatting blocks and `<sup>` wrappers for link clusters.
+- Publications and talks are data: add papers to `_data/publications.yml` (areas in `_data/pub_tags.yml`) and talks to `_data/talks.yml`; `_pages/publications.html`, `_includes/publication.html` and `_includes/talk.html` only render them. Never recreate `_pages/publications.md` (it silently replaces the page). Portfolio and CV are Markdown inside `<section class="panel" markdown="1">` blocks.
 - Attachments (papers, slides, demos) are stored in `files/` (often namespaced by date) and referenced via `{{ '/files/... | relative_url }}` to survive base URL changes.
 - Redirects rely on `redirect_from` entries in front matter (see `_pages/about.md` and `_pages/cv.md`); always add redirects when changing permalinks to avoid 404s.
 
